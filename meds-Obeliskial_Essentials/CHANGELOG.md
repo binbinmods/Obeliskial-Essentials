@@ -1,3 +1,7 @@
+# 2.0.1
+
+Shifted Traits and associated functions to Obeliskial Content
+
 # 2.0.0
 
 Update for AtO v1.7.6.3

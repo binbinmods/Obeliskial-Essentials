@@ -419,7 +419,7 @@ namespace Obeliskial_Essentials
             // Export All Data
             ButtonRef btnExportData = UIFactory.CreateButton(devToolsScrollContent, "btnExportData", "Export Data");
             UIFactory.SetLayoutElement(btnExportData.Component.gameObject, minHeight: 30, minWidth: 100, flexibleWidth: 0, flexibleHeight: 0);
-            btnExportData.ButtonText.fontStyle = FontStyle.Bold;
+            // btnExportData.ButtonText.fontStyle = FontStyle.Bold;
             btnExportData.Component.onClick.AddListener(delegate
             {
                 try
@@ -737,7 +737,7 @@ namespace Obeliskial_Essentials
             int a = 0;
             foreach (SubClassData scd in Globals.Instance.SubClass.Values)
             {
-                LogDebug("Profile Editor ConstructPanelContent: Creating individual hero: " + scd.Id);
+                // LogDebug("Profile Editor ConstructPanelContent: Creating individual hero: " + scd.Id);
                 if (!scd.MainCharacter || scd.Id == "medsdlcone" || scd.Id == "medsdlctwo" || scd.Id == "medsdlcthree" || scd.Id == "medsdlcfour")
                     continue;
                 GOSCDHorizontal = UIFactory.CreateUIObject("medsSCDHorizontal" + scd.Id, heroColumns[a % 3]);
